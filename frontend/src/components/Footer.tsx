@@ -90,7 +90,7 @@ const Footer: React.FC = () => {
           <p>
             &copy; {new Date().getFullYear()} {COMPANY_INFO.name}. {t('footer.rights')} | Built By{' '}
             <a 
-              href="https://portfolio-page-kdqi.onrender.com"
+              href="https://shui-cohen-portfolio.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="text-orange-400 hover:text-orange-300 transition-colors"
